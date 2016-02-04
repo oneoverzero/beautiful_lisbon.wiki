@@ -1,1 +1,0 @@
-Interesting monuments to visit
